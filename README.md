@@ -1,18 +1,18 @@
-# Titulo  
+# Análisis de sectores con mayor demanda laboral, formación académica y distribución territorial en Ecuador  
 **Sub titulo**
 
 **Curso:** Samsung Innovation Campus – Módulo de Python (Ecuador 2026)  
-**Sección:** EC...
+**Sección:** EC-A
 
 
 ---
 
 ## 👥 Integrantes del Grupo
--
--
--
--
--
+- Augusto Salazar
+- Miguel Benavides
+- Sebastián Cuchala
+- Diego Morales
+- Jesse Correa
 
 ---
 

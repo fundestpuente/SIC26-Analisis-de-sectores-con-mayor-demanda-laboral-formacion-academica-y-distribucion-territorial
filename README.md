@@ -21,6 +21,19 @@
 
 ---
 
+## 📊 Fuente de los Datos
+
+El proyecto usa el dataset **Jobs in Ecuador** (jobEcuador), publicado por Fidel Zambrano en Mendeley Data.
+
+- **Archivo:** `dataset.csv`, copia sin modificaciones del archivo publicado (4535 filas y 28 columnas).
+- **Contenido:** publicaciones de empleo de LinkedIn para Ecuador, recogidas entre diciembre de 2025 y mayo de 2026 según el autor.
+- **Enlace:** https://data.mendeley.com/datasets/hzvxzy5453/1
+- **Licencia:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**Cita:** F. Zambrano, "Jobs in Ecuador," Mendeley Data, V1, 2026, doi: [10.17632/hzvxzy5453.1](https://doi.org/10.17632/hzvxzy5453.1).
+
+---
+
 ## ⚙️ Instrucciones de Instalación y Ejecución
 
 ### Requisitos
